@@ -16,7 +16,7 @@
  *  3. TRIGGER RATE: the share that trigger the bonus (feature_triggered), against the exact P(≥ 3
  *     scatters) from the same enumeration's scatter histogram — two-sided exact binomial.
  *
- * A deviation turns the step to INFO — never to FLAG or FAIL: profile policy INFORMATIONAL (Mike
+ * A deviation turns the step to INFO — never to FLAG or FAIL: profile policy INFORMATIONAL (adopted
  * 2026-09-29), reported, never counted, verdict unchanged. The measured statistics live in `data`.
  */
 

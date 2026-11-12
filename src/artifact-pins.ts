@@ -28,12 +28,12 @@
  * and pinned twice (here and in tests/steps/enumeration.ts); disclosed in MANIFEST.md.
  *
  * rtp-convergence.html RE-PINNED 2026-09-28 (previous pin d1c9c49f…): Chart.js 4.4.7 is inlined verbatim
- * (Mike's review F16) instead of loaded from cdn.jsdelivr.net. Regenerated with `PF_EMIT=1 npm run simulate`;
+ * (QA finding F16) instead of loaded from cdn.jsdelivr.net. Regenerated with `PF_EMIT=1 npm run simulate`;
  * simulation-results.json came back byte-identical (4becfea4…) and the html diff is the one <script> tag.
  *
  * rtp-convergence.html RE-PINNED 2026-10-19 (previous pin 71afebab…): the reference line was the operator's
  * 100% claim (config.rtp) labelled "Theoretical"; it is now the exact 2^32 figure from deriveEnumeratedRtp
- * (99.9720%) and the claim is named beside it (Mike's QA, 19 Oct 2026). Regenerated with
+ * (99.9720%) and the claim is named beside it (QA, 19 Oct 2026). Regenerated with
  * `PF_EMIT=1 npm run simulate`; simulation-results.json came back byte-identical (4becfea4…) and the html diff
  * is the legend, the theoretical stat tile and the `theoretical` constant.
  */

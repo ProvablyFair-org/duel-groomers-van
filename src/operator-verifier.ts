@@ -5,7 +5,7 @@
  * "// Provably Fair Slots Verification (PCG32 PRNG)". It was pulled from https://duel.com/fairness/verify on
  * 2026-05-19 and saved as one JSON string literal to qa-workspace/duel/findings/duel-gv-verify-code.js
  * (qa-workspace/duel/findings/verify-bets-tool-groomers-van.md, "Addendum — Random parity vs
- * duel.com/fairness/verify (2026-05-19, per Mike DM)"); copied byte for byte into this package on 2026-09-26
+ * duel.com/fairness/verify (2026-05-19)"); copied byte for byte into this package on 2026-09-26
  * (SHA-256 20fefa7d…, identical to the source file).
  *
  * The runner (verifier-parity/operator/run-operator-verifier.cjs) decodes the literal and runs the code

@@ -42,7 +42,7 @@ export function run(ctx: VerifyContext): StepResult[] {
     for (const b of ctx.bets) {
       // Counted by VALUE, not by string: the 20 bonus buys record their $0.20 stake as "0.2" and
       // every other $0.20 bet as "0.200000000000000000", which a string Set counted as two stakes
-      // (8 reported until 19 Oct 2026; there are 7 — Mike's QA, 19 Oct 2026).
+      // (8 reported until 19 Oct 2026; there are 7 — QA, 19 Oct 2026).
       seenStakes.add(String(Number(b.response.bet_amount_currency)));
       const em = parseFloat(b.response.edge_multiplier);
       if (Math.abs(em - 1) < 1e-9) ok++;

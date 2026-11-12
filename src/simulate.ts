@@ -674,13 +674,13 @@ console.log(`\nWrote ${OUTPUTS_LABEL}/simulation-results.json (${(fs.statSync(pa
 // ── RTP convergence chart (self-contained HTML) ────────────────────────────
 
 // The pinned chart is self-contained: Chart.js is inlined from the exact-pinned devDependency
-// (package.json chart.js 4.4.7), never loaded from a CDN (Mike's review 2026-09-28, F16).
+// (package.json chart.js 4.4.7), never loaded from a CDN (QA finding F16, 2026-09-28).
 const CHARTJS_SOURCE = fs.readFileSync(path.join(path.dirname(require.resolve('chart.js')), 'chart.umd.js'), 'utf8');
 
 // The reference line is the game's theoretical RTP: the exact 2^32 enumeration + session
 // convolution that Step 32 derives (tests/steps/enumeration.ts deriveEnumeratedRtp), read from the
 // committed artifacts. Until 19 Oct 2026 the line was the operator's 100% claim (config.rtp)
-// labelled "Theoretical" (Mike's QA, 19 Oct 2026); the claim is now shown and named separately.
+// labelled "Theoretical" (QA, 19 Oct 2026); the claim is now shown and named separately.
 const ENUMERATED = deriveEnumeratedRtp(OUTPUTS_COMMITTED);
 if (!ENUMERATED) throw new Error('simulate: the pinned enumeration artifacts are missing (Steps 29–31)');
 const THEORETICAL_PCT = ENUMERATED.totalRtp * 100;

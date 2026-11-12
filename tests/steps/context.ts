@@ -9,7 +9,7 @@
 import type { GVBet, SeedRotation, GVDataset, OperatorConfig } from '../../src/types';
 import type { Paytable } from '../../src/paytable';
 
-/** INFO: an informational step's deviation (profile policy INFORMATIONAL — the live-sample fit, Mike
+/** INFO: an informational step's deviation (profile policy INFORMATIONAL — the live-sample fit, adopted
  *  2026-09-29): reported, never counted as a flag, never affects the verdict. */
 export type StepStatus = 'PASS' | 'FLAG' | 'FAIL' | 'INFO';
 
