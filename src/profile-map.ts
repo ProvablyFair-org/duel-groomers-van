@@ -171,7 +171,7 @@ export const STEP_CLAIMS: Record<number, StepClaims> = {
       + 'claim table\'s one row, held to the claim by RTP-CLAIM 1.2.0, switched on (src/rtp-settings.ts): outcome PASS, within the '
       + '0.1 pp band; a house-side miss would be an operator-origin FLAG here and the verdict RTP FIGURE OVERSTATED (exit 5), never '
       + 'NOT PROVABLY FAIR. Until 14 Oct the step compared the total with the claim itself (PASS within 0.1 pp, FLAG 0.1–1 pp, '
-      + 'FAIL beyond). Note restated 19 Oct 2026 (Mike\'s QA)' }] },
+      + 'FAIL beyond). Note restated 19 Oct 2026 (QA)' }] },
   33: { claims: [{ id: 'GROOMERS-27', coverage: 'partial',
     note: 'all 13 tracked artifacts under outputs/ hash-checked against src/artifact-pins.ts (absent/altered FAILs), each '
       + 'un-ignored by name; verify writes only to outputs/run/ unless PF_EMIT=1; since 2026-09-26 simulation-results.json '
@@ -191,7 +191,7 @@ export const STEP_CLAIMS: Record<number, StepClaims> = {
       + 'violations. FLAG probed (M34: one served multiplier forged to 5,001)' }] },
   35: { claims: [{ id: 'GROOMERS-22', coverage: 'full',
     note: 'added 2026-09-26, informational (a deviation is INFO — reported, never counted, verdict unchanged; profile '
-      + 'policy INFORMATIONAL, Mike 2026-09-29): the initial-deal symbol frequencies of the 5,730 regular base spins per '
+      + 'policy INFORMATIONAL, adopted 2026-09-29): the initial-deal symbol frequencies of the 5,730 regular base spins per '
       + 'reel against the published base-game reel weights (χ², bins pooled to expected ≥ 5), the hit rate against the base '
       + 'enumeration\'s exact win_rate and the trigger rate against the exact P(≥ 3 scatters) (two-sided exact binomial); 8 '
       + 'tests at Bonferroni 0.01/8. Measured: all 8 above the bound (smallest: trigger rate p = 0.156, 33 triggers vs 25.2 '
@@ -222,7 +222,7 @@ export const PACKAGE_CHECKS: Array<{ id: string; artifact: string; coverage: Cov
     note: 'restated 2026-09-26 as the framework rows S5-1 … S5-8 between S5-MATRIX markers, each tied to a scored step or Not '
       + 'tested — disclosed; the package\'s own attack categories follow: 10 in the table (13 until the 4 Oct 2026 '
       + 'consolidation; the other three — multi-account treatment, cherry-picked seed selection, buy-spin grid content — are '
-      + 'listed under it as acknowledged but not detectable; restated 19 Oct 2026, Mike\'s QA)' },
+      + 'listed under it as acknowledged but not detectable; restated 19 Oct 2026, QA)' },
   { id: 'GROOMERS-25', artifact: 'MANIFEST.md#verify-a-bet', coverage: 'full',
     note: 'since 2026-09-26 the package carries an ordered six-step "Verify one of your own spins" (now MANIFEST "Verify a bet") '
       + 'paste-path in the declaration\'s field names (the Duel Dice DICE-25 pattern): (1) where the seed is revealed — seed '

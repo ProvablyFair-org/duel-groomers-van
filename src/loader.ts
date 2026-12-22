@@ -170,11 +170,15 @@ export const LIVE_FIT_ALPHA = 0.01;
  * recomputation reads them. They show the config as fetched that day equals the pinned one: the
  * groomers-van entry equals groomers-van-config-v1.4.json, and the rules body has the same SHA-256 as
  * paytable-from-rules-endpoint.json (MANIFEST, Dataset and capture).
+ *
+ * paytable-extracted-from-help.json RE-PINNED 2026-12-22 (previous pin d10e08fa…): one string of the
+ * auditor's own extraction metadata, `_extraction.source`, was reworded; the extracted paytable and the
+ * file's other bytes are unchanged.
  */
 export const RAW_FILE_PINS: Readonly<Record<string, string>> = Object.freeze({
   'client-seed-snapshot.json':          'e0b1e4a62e78f28ed13c57d6cb3ce6885ee98a04b7c051b1e46b526c88b3e3db',
   'groomers-van-config-v1.4.json':      'e08f41da9a1d2ab4a634e3f14dc2d52858520dc9620c327599cac1e5c09c2b87',
-  'paytable-extracted-from-help.json':  'd10e08fa0887c07d9123bd0d815a14fd61e74dee4cb2c0e2ed76efe56a98ec9a',
+  'paytable-extracted-from-help.json':  'f5992cd3250e8c9f7030bbe438239a7fecd7c22479c3cec6d131271d45e25d6d',
   'paytable-from-rules-endpoint.json':  'c3479bf62ee9ed45896506db8972a9b338b693345db47633687af440b27ffcd1',
   'spin-1835724-request.json':          '1586b652311511643cdba65f39f90b86516b11e624aaf3017e8d5c9f58b0711b',
   'spin-1835724-response.json':         'e1ec2db3e732f96aef23c232767abd8972655656ad21adbac67381be410089ea',

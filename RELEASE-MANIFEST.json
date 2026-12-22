@@ -2,7 +2,7 @@
   "auditId": "PF-2026-DL10",
   "game": "groomers-van",
   "casino": "duel",
-  "release": "v1.2.2",
+  "release": "v1.2.3",
   "framework": "1.1",
   "simulation": {
     "seeding": "pinned",
@@ -27,7 +27,7 @@
     "data/groomers-van-smoke-test-1778204681017.json.gz": "60a23a2b137613b2e0e23d0792773d7d9c5b37cfd24fd6a623aafdbb3d98e1ea",
     "data/raw/client-seed-snapshot.json": "e0b1e4a62e78f28ed13c57d6cb3ce6885ee98a04b7c051b1e46b526c88b3e3db",
     "data/raw/groomers-van-config-v1.4.json": "e08f41da9a1d2ab4a634e3f14dc2d52858520dc9620c327599cac1e5c09c2b87",
-    "data/raw/paytable-extracted-from-help.json": "d10e08fa0887c07d9123bd0d815a14fd61e74dee4cb2c0e2ed76efe56a98ec9a",
+    "data/raw/paytable-extracted-from-help.json": "f5992cd3250e8c9f7030bbe438239a7fecd7c22479c3cec6d131271d45e25d6d",
     "data/raw/paytable-from-rules-endpoint.json": "c3479bf62ee9ed45896506db8972a9b338b693345db47633687af440b27ffcd1",
     "data/raw/spin-1835724-request.json": "1586b652311511643cdba65f39f90b86516b11e624aaf3017e8d5c9f58b0711b",
     "data/raw/spin-1835724-response.json": "e1ec2db3e732f96aef23c232767abd8972655656ad21adbac67381be410089ea",
@@ -45,12 +45,12 @@
     "outputs/bonus-session-ev-exact-14.json": "79236fe8facf3b6ab33238a51a121f333f80bb38e0ec9361a5585fd81bc97461",
     "outputs/bonus-session-ev-exact-8.json": "15a11d74e7fc10e4426bb013e4d5e1f9204e2620cf5307f51ba8f7c01b4945e2",
     "outputs/bonus-session-ev-exact.json": "139ea735aa4fd7f6b59f87fcb5538a9381b7261d26101aba80e7c7d58bcb0e2a",
-    "outputs/bonus-session-ev.json": "3825f47da8873725071dae171df82462e395669454180303ef04258ce3692125",
+    "outputs/bonus-session-ev.json": "ce59732df8267c3d37a4f4953deba0fff2679bfe0b0b5036908e7e15fcec768c",
     "outputs/cpu-base-2pow32.json": "2007a70eef5e6f6ebb23eb50eb1df0e7967a41b308fd7f49f330e6b7f3758ab7",
     "outputs/cpu-bonus-2pow32.json": "7f4b0f588723e48b8552e1dd240f1045a4df5144e4193736f3100faae8f8b086",
     "outputs/rtp-convergence.html": "89e63d82d12a212e63529066f92954c0421a494caf9d9759155aafa7becc8165",
     "outputs/simulation-results.json": "4becfea46f75bb5715343cfad9ee0de64f5438eb6823975c981c7facb930c8cf",
-    "outputs/verification-results.json": "629a057e617e6f8c68b184d138442e71238170f15e97b9771869fae297fcefcd",
+    "outputs/verification-results.json": "75bd54b92176f97f197662da7c54ee884ca88edc11635b9a8f6a5f1725f61b9e",
     "outputs/rtp-claim-table.json": "58de71cb6dc34e2e758bcc5596813a459cad8657c5c3d7b8a4b584b92895588a"
   },
   "verdict": "PROVABLY FAIR — Full Pass",
@@ -71,7 +71,7 @@
     "stage": "production",
     "qualifier": null
   },
-  "supersedes": "v1.2.1",
+  "supersedes": "v1.2.2",
   "signature": "SHA256:gEujiJm2pRyq7lQsfYQfQ1r97H/J7GdaKHbOW8GtikY",
   "falsifiability": {
     "registry": "tests/mutations.json",

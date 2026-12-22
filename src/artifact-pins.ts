@@ -36,6 +36,10 @@
  * (99.9720%) and the claim is named beside it (QA, 19 Oct 2026). Regenerated with
  * `PF_EMIT=1 npm run simulate`; simulation-results.json came back byte-identical (4becfea4…) and the html diff
  * is the legend, the theoretical stat tile and the `theoretical` constant.
+ *
+ * bonus-session-ev.json RE-PINNED 2026-12-22 (previous pin 3825f47d…): its per_spin_artifact.path was a path
+ * on the machine that first ran it. Regenerated with `npm run session-ev` from the pinned bonus-2pow32.json
+ * (same sha256 in the file); the diff is that path and `elapsed_sec`, every other field is identical.
  */
 export const ARTIFACT_PINS: Readonly<Record<string, string>> = Object.freeze({
   'base-2pow32.json':
@@ -55,7 +59,7 @@ export const ARTIFACT_PINS: Readonly<Record<string, string>> = Object.freeze({
   'bonus-session-ev-exact.json':
     '139ea735aa4fd7f6b59f87fcb5538a9381b7261d26101aba80e7c7d58bcb0e2a',
   'bonus-session-ev.json':
-    '3825f47da8873725071dae171df82462e395669454180303ef04258ce3692125',
+    'ce59732df8267c3d37a4f4953deba0fff2679bfe0b0b5036908e7e15fcec768c',
   'cpu-base-2pow32.json':
     '2007a70eef5e6f6ebb23eb50eb1df0e7967a41b308fd7f49f330e6b7f3758ab7',
   'cpu-bonus-2pow32.json':

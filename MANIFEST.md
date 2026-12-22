@@ -1,6 +1,6 @@
 # Duel Groomer's Van — Consolidated Audit Overview
 
-**Audit ID:** PF-2026-DL10 · **Auditor:** ProvablyFair.org · **Release:** `v1.2.2` · **Framework:** 1.1
+**Audit ID:** PF-2026-DL10 · **Auditor:** ProvablyFair.org · **Release:** `v1.2.3` · **Framework:** 1.1
 
 Audit dates: 2026-05-04 – 2026-05-11 (capture and verification); enumeration artifacts 2026-05-23 – 2026-05-28. Publication date: 4 June 2026 (v1.0.0 public release). Audit report: https://audit.provablyfair.org/casino/duel/games/groomers-van/overview. Game type: slot (5×6 cluster pays, cascading tumbles, sticky tumble multipliers in the bonus, free-spin bonus with retriggers, bonus buy). Runtime: Node 22.x (`package.json` `engines`, `.nvmrc`). Each scored step carries the ProvablyFair.org Groomer's Van profile check(s) it implements (`src/profile-map.ts`, emitted as `profileIds` in `outputs/verification-results.json`); the profile is **1.0.2** (approved as cited, Methodology v1.1 decision D6, 14 October 2026). The machine-readable release identity is in [RELEASE-MANIFEST.json](RELEASE-MANIFEST.json).
 
@@ -529,7 +529,7 @@ Canonical hashes of the enumeration and session-EV artifacts (`npm test` verifie
 ```
 base-2pow32.json                 sha256: 0b890eef7153fcdf14c69d8559de8d3f50af558e5464974627db2103ee22d5a1
 bonus-2pow32.json                sha256: e878256256cf59edb458d6ec0f5b1cc5ea6e2d45764636676362345d4cdfdb14
-bonus-session-ev.json            sha256: 3825f47da8873725071dae171df82462e395669454180303ef04258ce3692125
+bonus-session-ev.json            sha256: ce59732df8267c3d37a4f4953deba0fff2679bfe0b0b5036908e7e15fcec768c
 cpu-base-2pow32.json             sha256: 2007a70eef5e6f6ebb23eb50eb1df0e7967a41b308fd7f49f330e6b7f3758ab7
 cpu-bonus-2pow32.json            sha256: 7f4b0f588723e48b8552e1dd240f1045a4df5144e4193736f3100faae8f8b086
 bonus-session-ev-exact-8.json    sha256: 15a11d74e7fc10e4426bb013e4d5e1f9204e2620cf5307f51ba8f7c01b4945e2
@@ -601,6 +601,7 @@ The verdict rests on direct cryptographic checks (the seed chain, per-spin RNG o
 | `v1.2.0` | The RNG rebuilt from a written specification instead of ported from Duel's code; Duel's code kept as a second check. Below, "21 October 2026" and "20 October 2026". | unchanged |
 | `v1.2.1` | Errata: adds `.gitattributes` (`* -text`) so a Windows git clone keeps every file byte-identical; no audit content changed. | unchanged |
 | `v1.2.2` | Wording errata: internal references removed; no change to data, code paths or results. | unchanged |
+| `v1.2.3` | Wording errata: internal references removed from the descriptive strings written into `outputs/verification-results.json`, which was re-emitted with `PF_EMIT=1 npm run verify`; `outputs/bonus-session-ev.json` was re-emitted with `npm run session-ev` so that its input path is the package's own, and re-pinned (only the path and the run time in it changed); one string of the auditor's own extraction metadata in `data/raw/paytable-extracted-from-help.json` (`_extraction.source`) was reworded and the file re-pinned, its extracted paytable unchanged; no change to the bet dataset, checks, figures or results. | unchanged |
 
 ### 21 October 2026 — final QA corrections (v1.2.0)
 

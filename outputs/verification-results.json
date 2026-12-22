@@ -636,8 +636,8 @@
           },
           {
             "file": "paytable-extracted-from-help.json",
-            "pinned": "d10e08fa0887c07d9123bd0d815a14fd61e74dee4cb2c0e2ed76efe56a98ec9a",
-            "actual": "d10e08fa0887c07d9123bd0d815a14fd61e74dee4cb2c0e2ed76efe56a98ec9a",
+            "pinned": "f5992cd3250e8c9f7030bbe438239a7fecd7c22479c3cec6d131271d45e25d6d",
+            "actual": "f5992cd3250e8c9f7030bbe438239a7fecd7c22479c3cec6d131271d45e25d6d",
             "match": true
           },
           {
@@ -1299,7 +1299,7 @@
         {
           "id": "GROOMERS-19",
           "coverage": "full",
-          "note": "derived half: total RTP = base RTP (exhaustive 2^32) + P(trigger) × E[session | trigger] (exact convolution) = 99.9720 %, 0.028 pp below the operator's 100 % claim. Since 14 Oct 2026 (FIXPASS2 C3) the step scores the derivation only (the base RTP must equal the base artifact's own sum / count and histogram mean), and the derived total is the RTP claim table's one row, held to the claim by RTP-CLAIM 1.2.0, switched on (src/rtp-settings.ts): outcome PASS, within the 0.1 pp band; a house-side miss would be an operator-origin FLAG here and the verdict RTP FIGURE OVERSTATED (exit 5), never NOT PROVABLY FAIR. Until 14 Oct the step compared the total with the claim itself (PASS within 0.1 pp, FLAG 0.1–1 pp, FAIL beyond). Note restated 19 Oct 2026 (Mike's QA)"
+          "note": "derived half: total RTP = base RTP (exhaustive 2^32) + P(trigger) × E[session | trigger] (exact convolution) = 99.9720 %, 0.028 pp below the operator's 100 % claim. Since 14 Oct 2026 (FIXPASS2 C3) the step scores the derivation only (the base RTP must equal the base artifact's own sum / count and histogram mean), and the derived total is the RTP claim table's one row, held to the claim by RTP-CLAIM 1.2.0, switched on (src/rtp-settings.ts): outcome PASS, within the 0.1 pp band; a house-side miss would be an operator-origin FLAG here and the verdict RTP FIGURE OVERSTATED (exit 5), never NOT PROVABLY FAIR. Until 14 Oct the step compared the total with the claim itself (PASS within 0.1 pp, FLAG 0.1–1 pp, FAIL beyond). Note restated 19 Oct 2026 (QA)"
         }
       ]
     },
@@ -1490,7 +1490,7 @@
         {
           "id": "GROOMERS-22",
           "coverage": "full",
-          "note": "added 2026-09-26, informational (a deviation is INFO — reported, never counted, verdict unchanged; profile policy INFORMATIONAL, Mike 2026-09-29): the initial-deal symbol frequencies of the 5,730 regular base spins per reel against the published base-game reel weights (χ², bins pooled to expected ≥ 5), the hit rate against the base enumeration's exact win_rate and the trigger rate against the exact P(≥ 3 scatters) (two-sided exact binomial); 8 tests at Bonferroni 0.01/8. Measured: all 8 above the bound (smallest: trigger rate p = 0.156, 33 triggers vs 25.2 expected). INFO probed (M35: every initial-deal cell counted as the reel's first symbol)"
+          "note": "added 2026-09-26, informational (a deviation is INFO — reported, never counted, verdict unchanged; profile policy INFORMATIONAL, adopted 2026-09-29): the initial-deal symbol frequencies of the 5,730 regular base spins per reel against the published base-game reel weights (χ², bins pooled to expected ≥ 5), the hit rate against the base enumeration's exact win_rate and the trigger rate against the exact P(≥ 3 scatters) (two-sided exact binomial); 8 tests at Bonferroni 0.01/8. Measured: all 8 above the bound (smallest: trigger rate p = 0.156, 33 triggers vs 25.2 expected). INFO probed (M35: every initial-deal cell counted as the reel's first symbol)"
         }
       ]
     }
@@ -1515,7 +1515,7 @@
         "id": "GROOMERS-23",
         "artifact": "MANIFEST.md#verification-results",
         "coverage": "full",
-        "note": "restated 2026-09-26 as the framework rows S5-1 … S5-8 between S5-MATRIX markers, each tied to a scored step or Not tested — disclosed; the package's own attack categories follow: 10 in the table (13 until the 4 Oct 2026 consolidation; the other three — multi-account treatment, cherry-picked seed selection, buy-spin grid content — are listed under it as acknowledged but not detectable; restated 19 Oct 2026, Mike's QA)"
+        "note": "restated 2026-09-26 as the framework rows S5-1 … S5-8 between S5-MATRIX markers, each tied to a scored step or Not tested — disclosed; the package's own attack categories follow: 10 in the table (13 until the 4 Oct 2026 consolidation; the other three — multi-account treatment, cherry-picked seed selection, buy-spin grid content — are listed under it as acknowledged but not detectable; restated 19 Oct 2026, QA)"
       },
       {
         "id": "GROOMERS-25",

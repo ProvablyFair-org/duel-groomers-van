@@ -12,7 +12,7 @@
     "7": 10
   },
   "per_spin_artifact": {
-    "path": "/home/paulo/work/gv-cuda/out/bonus-2pow32.json",
+    "path": "outputs/bonus-2pow32.json",
     "sha256": "e878256256cf59edb458d6ec0f5b1cc5ea6e2d45764636676362345d4cdfdb14",
     "rtp": 12.153351084085603,
     "win_rate": 0.7324116101954132,
@@ -26,7 +26,7 @@
     "avg_retriggers_per_session": 0.0123636,
     "max_win_cap_hit_rate": 8e-7,
     "max_session_payout": 5000,
-    "elapsed_sec": 3.861
+    "elapsed_sec": 4.359
   },
   "session_histogram": [
     [
